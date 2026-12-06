@@ -102,7 +102,7 @@ BIGRAM_EXCLUDE_PARTICLES = {
     "这", "那", "我", "你", "他", "她", "它", "也", "都", "就", "还", "又", "很", "更", "最",
 }
 
-# 5. 人工认知特征标注体系（14 大多标签维度）
+# 5. 人工认知特征标注体系（19 大多标签维度）
 COGNITIVE_TAXONOMY = {
     "元反讽/解构提问": {
         "keywords": {
@@ -969,7 +969,7 @@ def main():
         prior_strength=PRIOR_STRENGTH,
     )[:15]
 
-    # 汇总 11 大认知特征维度
+    # 汇总 19 大认知特征维度
     taxonomy_summary = []
     for dim, info in taxonomy_stats.items():
         recs = info["records"]
